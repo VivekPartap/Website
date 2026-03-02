@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Neural Sneakers",
+    "slug": "neural-sneakers",
+    "description": "Adaptive cushioning with AI gait analysis.",
+    "price": 199,
+    "inventory": 120,
+    "tags": ["fashion", "running", "ai"]
+  },
+  {
+    "name": "Quantum Jacket",
+    "slug": "quantum-jacket",
+    "description": "Thermo-reactive fabric for all climates.",
+    "price": 249,
+    "inventory": 80,
+    "tags": ["fashion", "outerwear"]
+  }
+]

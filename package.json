@@ -1,0 +1,46 @@
+{
+<<<<<<< ours
+<<<<<<< ours
+  "name": "hp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^1.20.3",
+    "child_process": "^1.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.3",
+    "jspdf": "^4.1.0",
+    "mongoose": "^8.22.0",
+    "nodemailer": "^8.0.0",
+    "pdfkit": "^0.16.0"
+=======
+=======
+>>>>>>> theirs
+  "name": "ai-commerce-platform",
+  "private": true,
+  "workspaces": ["frontend", "backend", "ai-service"],
+  "scripts": {
+    "dev": "concurrently \"npm --workspace frontend run dev\" \"npm --workspace backend run dev\" \"npm --workspace ai-service run dev\"",
+    "build": "npm --workspace frontend run build && npm --workspace backend run build && npm --workspace ai-service run build",
+    "lint": "npm --workspace frontend run lint && npm --workspace backend run lint",
+    "test": "npm --workspace backend run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+<<<<<<< ours
+>>>>>>> theirs
+=======
+>>>>>>> theirs
+  }
+}
